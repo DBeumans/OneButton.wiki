@@ -1,4 +1,3 @@
 Welcome to the OneButton wiki!
 
-Unlockables
-
+[Unlockables](https://github.com/DBeumans/OneButton/wiki/Unlockables)
